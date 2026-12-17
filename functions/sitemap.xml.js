@@ -1,8 +1,8 @@
 const XML = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://trendradar-c30.pages.dev/</loc></url>
-  <url><loc>https://trendradar-c30.pages.dev/privacy.html</loc></url>
-  <url><loc>https://trendradar-c30.pages.dev/terms.html</loc></url>
+  <url><loc>https://trendradar-c30.pages.dev/privacy</loc></url>
+  <url><loc>https://trendradar-c30.pages.dev/terms</loc></url>
 </urlset>`;
 
 export function onRequestGet() {
